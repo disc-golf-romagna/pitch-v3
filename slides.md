@@ -158,7 +158,7 @@ class: progetto
 <br/>
 
 - creazione primo percorso ufficiale 9 ceste al Parco delle Ginestre, Faenza
-- creazione primo percorso urbano 9 ceste al Parco Bertozzi, Faenza
+- creazione primo percorso urbano 6 ceste al Parco Bertozzi, Faenza
 - promozione nazionale ed internazionale del percorso ufficiale sulle piattaforme di settore (udisc, pdga)
 - promozione locale del Disc Golf in scuole e parchi urbani durante eventi per studenti, giovani, sportivi e amanti della natura
 
